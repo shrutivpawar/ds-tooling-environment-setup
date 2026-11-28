@@ -10,5 +10,4 @@ Python virtual environment configured in VS Code with core Data Science librarie
    - macOS/Linux: `source .venv/bin/activate`
 3. Install dependencies:
    `pip install -r requirements.txt`
-4. Run verification script:
-   `python verify_setup.py`
+
