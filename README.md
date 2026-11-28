@@ -1,6 +1,4 @@
-# [Day 1] DS Tooling Environment Setup
-
-Python virtual environment configured in VS Code with core Data Science libraries (`pandas`, `numpy`, `scipy`, and `scikit-learn`).
+# Day 1 Task 2: BeautifulSoup routines to fetch, parse, and export structural HTML tables from public web portals.
 
 ## Setup Instructions
 1. Create a virtual environment:
@@ -11,4 +9,13 @@ Python virtual environment configured in VS Code with core Data Science librarie
 3. Install dependencies:
    `pip install -r requirements.txt`
 4. Run verification script:
-   `python verify_setup.py`
+   `python scrape_tables.py`
+
+## Quick Usage Example
+python
+from scrape_tables import fetch_html, extract_tables
+```
+html = fetch_html("[https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population](https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population)")
+    tables = extract_tables(html, table_class="wikitable")
+    print(tables[0].head())
+```
